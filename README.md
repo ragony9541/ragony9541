@@ -1,14 +1,7 @@
-![Ragony — AI, graphics and C++](./banner.svg)
+![Ragony](./banner.svg)
 
-I’m exploring AI after building a game engine in C++. I like working close to the GPU, from training models to tracing light.
+# 안녕하세요! Ragony입니다.
 
-### Selected projects
+## About me
 
-**[Vehere](https://github.com/ragony9541/Vehere)** · CUDA  
-My friends and I built a competition model that predicts whether a school has an AI focus using school data like enrollment. The repo includes our training code.
-
-**[Engine999](https://github.com/ragony9541/Engine999)** · C++ / DirectX 12  
-I built a game engine with real-time path tracing, NVIDIA DLSS, physics simulation and a cinematic render queue.
-
-**[finance_terminal](https://github.com/ragony9541/finance_terminal)** · C++  
-A native desktop terminal I built to look up stock prices and analyze market data.
+[Portfolio · www.ragony.com](https://www.ragony.com/)
