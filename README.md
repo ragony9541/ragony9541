@@ -4,6 +4,6 @@
 
 ## About me
 
-![Skills](https://skillicons.dev/icons?i=cpp,ruby,qt,blender)
+![Skills](https://skillicons.dev/icons?i=cpp,ruby,qt,ros,blender)
 
 [Portfolio · www.ragony.com](https://www.ragony.com/)
