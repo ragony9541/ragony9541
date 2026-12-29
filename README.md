@@ -4,6 +4,6 @@
 
 ## About me
 
-![Skills](https://skillicons.dev/icons?i=cpp,ruby,qt,ros,blender)
+![Skills](https://skillicons.dev/icons?i=cpp,ruby,qt,ros,blender)  ![CUDA](./cuda.svg)  ![Assembly](./asm.svg)
 
 [Portfolio · www.ragony.com](https://www.ragony.com/)
