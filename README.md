@@ -4,6 +4,6 @@
 
 ## About me
 
-![Skills](https://skillicons.dev/icons?i=cpp,ruby,qt,git,github,visualstudio,vscode,pr)
+![Skills](https://skillicons.dev/icons?i=cpp,ruby,qt)
 
 [Portfolio · www.ragony.com](https://www.ragony.com/)
