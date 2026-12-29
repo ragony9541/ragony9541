@@ -2,8 +2,6 @@
 
 I’m exploring AI after building a game engine in C++. I like working close to the GPU, from training models to tracing light.
 
-[Portfolio ↗](https://www.ragony.com/) · [All repositories ↗](https://github.com/ragony9541?tab=repositories)
-
 ### Selected projects
 
 **[Vehere](https://github.com/ragony9541/Vehere)** · CUDA  
